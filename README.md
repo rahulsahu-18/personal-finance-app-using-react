@@ -1,16 +1,14 @@
-# React + Vite
+🚀 Features
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Add Transactions: Easily log income or expenses with categories, amounts, and optional descriptions.
+Balance Overview: Real-time dashboard showing total income, expenses, and current balance.
+Transaction History: View all entries with delete functionality for easy management.
+Smart Filtering: Filter transactions by type (All/Income/Spend) and custom date ranges.
+Local Persistence: Data stored in browser (expandable to localStorage for persistence).
+Responsive Design: Works seamlessly on desktop and mobile with Tailwind CSS styling.
 
-Currently, two official plugins are available:
+🛠 Tech Stack
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
-
-## React Compiler
-
-The React Compiler is not enabled on this template. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Frontend: React 18+ with Hooks and Context API for state management.
+Styling: Tailwind CSS for modern, responsive UI.
+Build Tool: Vite (assumed for fast development).
