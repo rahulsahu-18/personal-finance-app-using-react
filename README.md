@@ -12,3 +12,10 @@ Responsive Design: Works seamlessly on desktop and mobile with Tailwind CSS styl
 Frontend: React 18+ with Hooks and Context API for state management.
 Styling: Tailwind CSS for modern, responsive UI.
 Build Tool: Vite (assumed for fast development).
+
+📦 Quick Start
+
+Clone the repo: git clone https://github.com/rahulsahu-18/personal-finance-app-using-react.git
+Install dependencies: npm install
+Run locally: npm run dev
+Open http://localhost:5173 and start tracking!
